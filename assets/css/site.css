@@ -530,10 +530,109 @@ main,
   gap: 10px 20px;
 }
 
-.home-feature__glance {
+/* Recap panel: a glass card with the winner's real value curve, on a lavender glow. */
+.home-feature__stage {
+  position: relative;
+  display: grid;
+  place-items: center;
   min-width: 0;
-  border-left: 1px solid var(--hairline);
-  background: var(--paper-muted);
+  margin: 0;
+  padding: clamp(64px, 6vw, 80px) clamp(24px, 3vw, 40px);
+  overflow: hidden;
+  border-left: 2px solid var(--ink);
+  background:
+    radial-gradient(70% 60% at 60% 40%, #d9d3fa, transparent 70%),
+    radial-gradient(40% 40% at 15% 90%, rgb(150 245 80 / 0.35), transparent 70%),
+    #f3f1fd;
+}
+
+.feature-glass {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  padding: 22px 22px 16px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.95), rgb(255 255 255 / 0.7));
+  box-shadow: 8px 8px 0 var(--purple);
+}
+
+.feature-glass__label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.feature-glass__value {
+  margin: 4px 0 2px;
+  color: var(--purple-deep);
+  font-size: clamp(2rem, 3.2vw, 2.6rem);
+  line-height: 1.05;
+}
+
+.feature-glass__delta {
+  margin: 0;
+  color: #287337;
+  font-size: 0.85rem;
+}
+
+.feature-glass__chart {
+  position: relative;
+  margin-top: 16px;
+}
+
+.feature-glass__chart svg {
+  display: block;
+  width: 100%;
+  height: 120px;
+}
+
+.feature-glass__dot {
+  position: absolute;
+  top: 7.3%;
+  right: 0;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--lime);
+  transform: translate(50%, -50%);
+}
+
+.feature-glass__axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.7rem;
+}
+
+.feature-float {
+  position: absolute;
+  z-index: 1;
+  padding: 9px 14px;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--control-radius);
+  background: rgb(255 255 255 / 0.85);
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.25;
+}
+
+.feature-float .num {
+  display: block;
+  color: var(--ink);
+  font-size: 1.2rem;
+}
+
+.feature-float--top {
+  top: 22px;
+  right: 22px;
+}
+
+.feature-float--bottom {
+  bottom: 22px;
+  left: 22px;
 }
 
 /* Events section becomes stacked tiles. */
@@ -937,8 +1036,8 @@ main,
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .home-feature__glance {
-    border-top: 1px solid var(--hairline);
+  .home-feature__stage {
+    border-top: 2px solid var(--ink);
     border-left: 0;
   }
 }
