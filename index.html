@@ -18,12 +18,6 @@
       rel="stylesheet">
     <link rel="stylesheet" href="assets/css/home.css">
 
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"
-      integrity="sha384-SALc35EccAf6RzGw4iNsyj7kTPr33K7RoGzYu+7heZhT8s0GZouafRiCg1qy44AS"
-      crossorigin="anonymous"
-    ></script>
     <link rel="stylesheet" href="assets/css/site.css">
     <script defer src="assets/js/home.js"></script>
   </head>
@@ -157,15 +151,36 @@
         aria-labelledby="events-title"
       >
         <header class="events__header">
-          <h2 id="events-title">
-            Events that turn ideas into
-            <span class="text-highlight">practice</span>
-          </h2>
-          <p>
-            Luban runs free online and in-person sessions where students can
-            test business ideas, learn from real decisions, and build confidence
-            before university and a career.
-          </p>
+          <div class="events__copy">
+            <p class="events__eyebrow"><span aria-hidden="true">&bull;</span> 7 events &middot; 2026</p>
+            <h2 id="events-title">
+              Events that turn ideas into
+              <span class="text-highlight">practice</span>
+            </h2>
+            <p>
+              Luban runs free online and in-person sessions where students can
+              test business ideas, learn from real decisions, and build
+              confidence before university and a career.
+            </p>
+          </div>
+          <div class="events__fan" aria-hidden="true">
+            <div class="event-ticket event-ticket--one">
+              <p class="event-ticket__date num">APR 5&ndash;12</p>
+              <p class="event-ticket__title">Stock Pitch Competition</p>
+              <span class="event-ticket__stamp">COMPLETED</span>
+            </div>
+            <div class="event-ticket event-ticket--two">
+              <p class="event-ticket__date num">JUN 27</p>
+              <p class="event-ticket__title">Economics Competition</p>
+              <span class="event-ticket__stamp">COMPLETED</span>
+            </div>
+            <div class="event-ticket event-ticket--three">
+              <p class="event-ticket__date num">OCT 14 &ndash; NOV 14</p>
+              <p class="event-ticket__title">Paper Trading Simulation</p>
+              <span class="event-ticket__stamp">COMPLETED</span>
+            </div>
+            <span class="events__seven num">7</span>
+          </div>
         </header>
 
         <section
@@ -242,9 +257,8 @@
           <header class="lesson-series__header">
             <h3 id="lesson-series-title">Teaching lessons</h3>
             <p>
-              Two entrepreneurship teaching events move from understanding the
-              mindset to building a business. Select an event to open its recap
-              or preview.
+              Two entrepreneurship teaching events moved from understanding the
+              mindset to building a business. Select an event to open its recap.
             </p>
           </header>
 
@@ -294,15 +308,15 @@
                 tabindex="0"
                 data-lesson-tab
               >
-                <span class="lesson-tab__status" data-state="upcoming"
-                  >Upcoming event</span
+                <span class="lesson-tab__status" data-state="complete"
+                  >Completed event</span
                 >
                 <span class="lesson-tab__title">Am I an Entrepreneur?</span>
                 <span class="lesson-tab__date"
                   >August 15 &middot; 1:30 PM ET</span
                 >
                 <span class="lesson-tab__cta">
-                  <span>Read event preview</span>
+                  <span>Preview event recap</span>
                   <span class="lesson-tab__cta-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
                       <path d="M5 12h13M14 7l5 5-5 5"></path>
@@ -365,15 +379,15 @@
               >
                 <h4>Turn an idea into a business students can explain.</h4>
                 <p>
-                  Students will learn how branding, operations, and funding work
-                  together inside a successful company. The session will also
-                  share resources and opportunities for young entrepreneurs,
+                  Students learned how branding, operations, and funding work
+                  together inside a successful company. The session also
+                  shared resources and opportunities for young entrepreneurs,
                   plus strategies for managing self-doubt and stress.
                 </p>
                 <dl class="lesson-panel__facts">
                   <div>
                     <dt>Status and date</dt>
-                    <dd>Upcoming lesson &middot; August 15 at 1:30 PM ET</dd>
+                    <dd>Completed lesson &middot; August 15 at 1:30 PM ET</dd>
                   </div>
                   <div>
                     <dt>Intended takeaway</dt>
@@ -493,7 +507,7 @@
       </section>
 
       <section
-        class="split page-frame"
+        class="split split--single page-frame"
         id="contact"
         aria-labelledby="contact-title"
       >
@@ -503,8 +517,8 @@
           </h2>
           <p>
             Students, educators, sponsors, mentors, admission officers, and
-            industry professionals are welcome to reach out. Tell us how you
-            would like to take part or work with Luban.
+            industry professionals are welcome to reach out. Email us and tell
+            us how you would like to take part or work with Luban.
           </p>
           <dl class="glance split__glance">
             <div>
@@ -520,64 +534,6 @@
               </dd>
             </div>
           </dl>
-        </div>
-        <div class="tile split__form">
-          <header class="tile__head">
-            <h3>Send a message</h3>
-            <p class="tile__meta">We reply by email</p>
-          </header>
-        <form
-          class="contact-form"
-          id="contact-form"
-          data-emailjs-public-key="Ql9fdB8-80sRNy095"
-          data-emailjs-service="service_15ofg9r"
-          data-emailjs-template="template_wbgu902"
-          novalidate
-        >
-          <div class="field">
-            <label for="name">Name</label>
-            <input
-              id="name"
-              name="name"
-              type="text"
-              autocomplete="name"
-              required>
-          </div>
-
-          <div class="field">
-            <label for="email">Email address</label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              autocomplete="email"
-              required>
-          </div>
-
-          <div class="field field--message">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6" required></textarea>
-          </div>
-
-          <p class="contact-form__consent">
-            We use your name and email only to reply to you. See our
-            <a href="privacy.html">privacy policy</a>.
-          </p>
-          <div class="contact-form__footer">
-            <p
-              class="form-status"
-              role="status"
-              aria-live="polite"
-              data-form-status
-            ></p>
-            <button class="form-submit" type="submit" id="form-submit">
-              <span data-submit-label>Send message</span>
-              <svg aria-hidden="true" viewBox="0 0 24 24">
-                <path d="M5 12h13M14 7l5 5-5 5"></path>
-              </svg>
-            </button>
-          </div>
-        </form>
         </div>
       </section>
     </main>
